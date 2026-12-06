@@ -1,7 +1,7 @@
 {
-  "latestVersion": "14.3.0",
-  "notes": "<p><strong>What's Changed</strong></p><ul><li>Support Scene Levels, draw blood more naturally, add a digitized (derez) style by @nscarpinatodev in https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/pull/1</li></ul><p><strong>New Contributors</strong></p><ul><li>@nscarpinatodev made their first contribution in https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/pull/1</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/releases/tag/v14.3.0",
+  "latestVersion": "14.3.1",
+  "notes": "<p><strong>What's Changed</strong></p><ul><li>v14.3.1: Token Magic filter fix, D&amp;D 3.5e preset by @nscarpinatodev in https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/pull/2</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/releases/tag/v14.3.1",
   "critical": false,
   "forceResetId": "",
   "announcement": {
