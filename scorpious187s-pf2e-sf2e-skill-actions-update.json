@@ -1,0 +1,13 @@
+{
+  "latestVersion": "0.1.0",
+  "notes": "<p>Initial release. A from-scratch successor to PF2e Skill Actions by Rowiz49, for Foundry v14 with the Pathfinder 2e (8.x) and Starfinder 2e (1.x) systems.</p><ul><li><strong>Skill Actions</strong> button on a character's Proficiencies tab adds every skill action the character can use: untrained actions always, trained-only actions for the skills the character is trained in.</li><li>Running it again only fills gaps, so it doubles as an update after training a skill.</li><li>Collapsible <strong>Skill Actions</strong> section on the Encounter, Exploration and Downtime action lists.</li><li>Starfinder 2e support, including the Computers and Piloting actions and the Starfinder exploration activities.</li><li><strong>Choose Actions</strong> settings dialog to pick which actions are handed out.</li><li>Spellcasting-only and focus-only activities are added only to characters that can use them.</li><li>Remove button that deletes only the actions the module added.</li><li><strong>Show in Skill Actions</strong> checkbox on action items.</li><li>Actions added by the original PF2e Skill Actions module are recognised.</li><li>Macro API: <em>addSkillActions</em>, <em>removeSkillActions</em>, <em>getWantedEntries</em>.</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-skill-actions/releases/tag/v0.1.0",
+  "critical": false,
+  "forceResetId": "",
+  "announcement": {
+    "show": false,
+    "id": "",
+    "title": "",
+    "content": ""
+  }
+}
