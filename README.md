@@ -10,7 +10,9 @@ and shows a board when `latestVersion` is newer than the installed version.
 `latestVersion`, `notes` and `notesUrl` are synced from what each module repo
 publishes on GitHub. For every manifest here, [`scripts/sync.mjs`](scripts/sync.mjs):
 
-1. finds the newest **published release** of `nscarpinatodev/{moduleId}`,
+1. finds the newest **published release** of `nscarpinatodev/{moduleId}` (or of
+   the repo `REPO_FOR_MODULE` names, for a module whose repo isn't named after
+   its id),
 2. takes `latestVersion` from its tag (`v1.2.0`, `1.2.0` and `release-14.0.0`
    all normalise to bare semver),
 3. takes `notes` from that version's **`CHANGELOG.md` section** when the repo
@@ -63,7 +65,10 @@ reach a user, the module must:
    in `EXPLICIT_MODULE_IDS` in the library's `constants.js`. An author of just
    `"Nick"` does not match.
 3. **Have a manifest here** named exactly `{moduleId}-update.json`, matching the
-   `id` in the module's `module.json` — not its repo or folder name.
+   `id` in the module's `module.json` — not its repo or folder name. When the
+   two differ, the id also needs an entry in `REPO_FOR_MODULE` in
+   [`scripts/sync.mjs`](scripts/sync.mjs), or sync looks for a repo that doesn't
+   exist and skips the manifest as having no release.
 
 All failures are silent by design (a dead feed must never break world load), so
 a module that misses any of these looks identical to one with no update.
@@ -87,7 +92,9 @@ a module that misses any of these looks identical to one with no update.
 
 Create `{moduleId}-update.json` with the schema above (any placeholder version),
 then run `node scripts/sync.mjs --only {moduleId}` to fill it from the module's
-latest release. Check the three conditions above on the module side.
+latest release. If the module's repo isn't named after its id, add the pair to
+`REPO_FOR_MODULE` in `scripts/sync.mjs` first. Check the three conditions above
+on the module side.
 
 ## Validation
 

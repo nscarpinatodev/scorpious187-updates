@@ -1,0 +1,13 @@
+{
+  "latestVersion": "0.1.0-rc.4",
+  "notes": "<p><strong>TRON Identity Rings 0.1.0-rc.4</strong></p><p>Fixes the module refusing to activate after a Starfinder system update.</p><p>RC3 was pinned to <em>sf2e</em> exactly 1.6.1 in three places: the manifest's system relationship (<em>minimum</em> and <em>maximum</em> both 1.6.1), the renderer's registration check, and the <em>ready</em> hook. With any later system release installed, Foundry would not let the module be enabled at all, and had it been enabled the two code checks would each have switched the integration off.</p><p><strong>Changes</strong></p><ul><li>The manifest now requires <em>sf2e</em> 1.6.1 as a minimum, with no maximum.</li><li>The renderer and the <em>ready</em> hook share one check (<em>unsupportedReason</em> in <em>scripts/core.js</em>): Foundry v14 and <em>sf2e</em> 1.6.1 or later.</li><li>Nothing else changed. The shader, atlas and spritesheet are byte-identical to RC3, so the retained WebGL evidence still applies. No actor/token migration is required.</li></ul><p>The version number was never what mattered. The module reads <em>system.traits.value</em> and the <em>system.slug</em> of ancestry and background items, and extends the core ring shader. The renderer already inspects the loaded shader before registering and refuses on any layout it does not recognise; that check stays as it was and is what protects against a core change.</p><p><strong>Update</strong></p><p>In Foundry Setup, update <strong>TRON Identity Rings</strong> using the testing manifest:</p><p>Confirm version <em>0.1.0-rc.4</em>, enable the module in the world, then reload every connected browser. Keep (or choose) the TRON native ring style in core settings.</p><p>Manual ZIP: <em>tron-identity-rings-0.1.0-rc.4.zip</em>. Target: Foundry v14 / sf2e 1.6.1 or later.</p><p><em>Full details in the release notes.</em></p>",
+  "notesUrl": "https://github.com/nscarpinatodev/tron_dynamic_ring_selector/releases/tag/v0.1.0-rc.4",
+  "critical": false,
+  "forceResetId": "",
+  "announcement": {
+    "show": false,
+    "id": "",
+    "title": "",
+    "content": ""
+  }
+}

@@ -5,7 +5,9 @@
  * release.
  *
  * For each {moduleId}-update.json in the repo root:
- *   - finds the newest published release of nscarpinatodev/{moduleId}
+ *   - finds the newest published release of nscarpinatodev/{moduleId} (or of
+ *     the repo REPO_FOR_MODULE names, for a module whose repo isn't named
+ *     after its id)
  *   - takes latestVersion from its tag (v1.2.0, 1.2.0, release-14.0.0, ...)
  *   - takes notes from that version's CHANGELOG.md section when the repo keeps
  *     one, else from the release body, converted to the board's HTML subset
@@ -32,6 +34,16 @@ import { versionFromTag } from './lib/semver.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OWNER = 'nscarpinatodev';
 const API = 'https://api.github.com';
+
+/**
+ * A manifest is named after the module's id, because that is what the library
+ * fetches. The repo is normally named the same; these are the ones that aren't.
+ */
+const REPO_FOR_MODULE = new Map([
+  ['pf2e-activity-manager', 'scorpious187s-pf2e-sf2e-activity-tracker'],
+  ['tron-identity-rings', 'tron_dynamic_ring_selector'],
+]);
+const repoFor = (moduleId) => REPO_FOR_MODULE.get(moduleId) ?? moduleId;
 
 const argv = process.argv.slice(2);
 const CHECK = argv.includes('--check');
@@ -64,7 +76,7 @@ async function api(path) {
 
 /** Newest published, non-draft release. Prereleases count; /latest skips them. */
 async function newestRelease(moduleId) {
-  const releases = await api(`/repos/${OWNER}/${moduleId}/releases?per_page=100`);
+  const releases = await api(`/repos/${OWNER}/${repoFor(moduleId)}/releases?per_page=100`);
   if (!Array.isArray(releases)) return null;
   const published = releases
     .filter((r) => !r.draft && r.published_at)
@@ -75,7 +87,7 @@ async function newestRelease(moduleId) {
 /** The repo's CHANGELOG.md, or null when it keeps none. */
 async function changelog(moduleId) {
   for (const path of ['CHANGELOG.md', 'changelog.md', 'docs/CHANGELOG.md']) {
-    const file = await api(`/repos/${OWNER}/${moduleId}/contents/${path}`);
+    const file = await api(`/repos/${OWNER}/${repoFor(moduleId)}/contents/${path}`);
     if (file?.content) return Buffer.from(file.content, 'base64').toString('utf8');
   }
   return null;
