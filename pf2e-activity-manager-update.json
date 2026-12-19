@@ -1,0 +1,13 @@
+{
+  "latestVersion": "0.3.1",
+  "notes": "<ul><li><strong>Fixed: a player's plan that keeps an accepted activity and adds another could not be accepted.</strong> The GM's Accept failed with &quot;That task is no longer on the calendar&quot; (accepted activities with no days worked were deleted before the new days were applied), so the player stayed at &quot;Waiting for the GM&quot;. Activities the new plan still uses are now kept.</li><li><strong>The GM always knows what players have sent.</strong> Before, a request showed only in that character's row, on the tab for its kind, in the party that was selected, and a downtime plan only inside the calendar window; nothing announced either. Now:<ul><li><strong>Waiting for you</strong>, at the top of the Activity Manager on every tab, lists every activity request and downtime plan from every party, each with a <strong>Show</strong> button that goes to where it is answered (the right party and tab, or the calendar on that character's tab).</li><li>When a request or plan arrives, the GM gets a notification and a chat card only GMs see, which stays in the chat log. A request that was accepted automatically says so the same way.</li><li>A GM who logs in while requests are waiting gets a notification that stays until dismissed.</li><li>The Downtime calendar button shows how many plans are waiting, and the calendar marks those characters' tabs <strong>Plan waiting</strong> and opens on one of them.</li></ul></li><li>A long &quot;Changes that need you&quot; list now scrolls in its own box instead of squeezing the tabs out of the window.</li><li><strong>Fixed: long dialogs ran off the screen with no scroll bar.</strong> The &quot;Run downtime&quot; preview for a large party could be taller than the window, hiding its button. Its list of characters now scrolls, with the clock choice and the button kept in view, and the dialog is wider. Every other dialog of the module scrolls too when it is taller than the screen.</li></ul><p><em>Full details in the release notes.</em></p>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-activity-tracker/releases/tag/v0.3.1",
+  "critical": false,
+  "forceResetId": "",
+  "announcement": {
+    "show": false,
+    "id": "",
+    "title": "",
+    "content": ""
+  }
+}
