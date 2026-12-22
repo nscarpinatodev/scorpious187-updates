@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.7.1",
-  "notes": "<p><strong>Fixed</strong></p><ul><li><strong>A redraw no longer sends the screen back to the top.</strong> The Pip-Boy learned where its screen was scrolled to from the browser, which reports a scroll a frame late. A redraw that came before that report, as can happen while the browser is busy, put the screen back at the top, and the late report from the replaced screen then recorded the top as its place. The place is now read off the screen itself as it is replaced.</li><li><strong>Someone moving a token no longer redraws your Pip-Boy.</strong> A move changes the MAP and nothing else, but every open Pip-Boy rebuilt its whole screen at each leg of every token's walk, whichever tab was up. Now only a Pip-Boy showing the MAP redraws; the others bring the MAP up to date when you turn to it. Switching the token's light still lights the POWER lamp on any tab.</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-pip-boy/releases/tag/v1.7.1",
+  "latestVersion": "1.8.0",
+  "notes": "<p><strong>Changed</strong></p><ul><li><strong>Foundry 14 is now required.</strong> On Foundry 13, stay on 1.7.1.</li></ul><p><strong>Fixed</strong></p><ul><li><strong>A player can no longer pose as someone else.</strong> Dropping an item, handing one over and hex travel are done by the GM's client when a player asks. It took the player's name from the request itself, which could be faked from the browser console to move another player's items or token. It now uses the sender Foundry's server reports, and refuses a request from anyone unknown.</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-pip-boy/releases/tag/v1.8.0",
   "critical": false,
   "forceResetId": "",
   "announcement": {
