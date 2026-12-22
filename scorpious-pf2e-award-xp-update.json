@@ -1,7 +1,7 @@
 {
-  "latestVersion": "0.2.0",
-  "notes": "<p>Adds Starfinder 2e support and updates the module for Foundry VTT v14.</p><p><strong>Compatibility</strong></p><ul><li>Works with both Pathfinder 2e and Starfinder 2e</li><li>Verified against Foundry v14, PF2e 8.6.1, and SF2e 1.6.1 (Foundry v13 still supported)</li></ul><p><strong>XP awards</strong></p><ul><li>Combat XP now matches the award shown in the system's encounter tracker, and goes to every member of the party</li><li>Eidolons, minions, and duplicate combatants no longer change the party size or XP total</li><li>Deleting an encounter that was never started no longer prompts for XP</li><li>Major accomplishment preset corrected to 80 XP (GM Core); minor and moderate stay 10 and 30</li></ul><p><strong>Dialog</strong></p><ul><li>Opening the dialog from the trophy button no longer starts at 0 XP with a preset selected</li><li>Each character's XP shows against their own level-up target instead of a fixed 1000</li><li>Threat ratings use the system's translated labels</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious-pf2e-award-xp/releases/tag/v0.2.0",
+  "latestVersion": "0.3.0",
+  "notes": "<p><strong>Requires Foundry 14.</strong> On Foundry 13, stay on 0.2.0.</p><p><strong>Requires Scorpious187's Module Library.</strong> Foundry offers to install it with this module. It tells GMs when an update is out.</p><p>No changes to how XP is awarded.</p>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious-pf2e-award-xp/releases/tag/v0.3.0",
   "critical": false,
   "forceResetId": "",
   "announcement": {

@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.11.0",
-  "notes": "<ul><li><strong>Foundry 14 is now required.</strong> On Foundry 13, stay on 1.10.1.</li><li><strong>A player can no longer pose as someone else.</strong> In D&amp;D 5e and D35E, giving an item to a character you do not own is done by the GM's client. It took the player's name from the request itself, which could be faked from the browser console to give away another player's items. It now uses the sender Foundry's server reports. The GM's list of everyone's volume does the same, so no one can answer for another player.</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-scifi-character-hud/releases/tag/v1.11.0",
+  "latestVersion": "1.12.0",
+  "notes": "<ul><li><strong>Full preview, from the scene bar.</strong> With Scorpious187's Compendium Scene Viewer active, a scene's preview has a button that opens the whole scene in a window, with its tokens, walls and lighting, without going there. The window has View Scene and Activate Scene for when it is the right one. GM only.</li><li><strong>The Scenes tab can open that preview too.</strong> &quot;Clicking a scene in the Scenes tab&quot; has a third choice for a GM with the viewer active: a click opens the preview, and Shift+click goes straight to the scene. What a click does now is unchanged until you choose it.</li><li><strong>The Mass Effect dossier reads shields only from the Mass Effect conversion.</strong> The standalone Shield Automation module is now part of the conversion, so the dossier no longer reads it. If you use that module without the conversion, the dossier no longer appears.</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-scifi-character-hud/releases/tag/v1.12.0",
   "critical": false,
   "forceResetId": "",
   "announcement": {
