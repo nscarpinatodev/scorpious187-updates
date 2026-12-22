@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.2",
-  "notes": "<ul><li><strong>Compatibility:</strong> marked as verified for Foundry VTT 14.371 and dnd5e 6.1.2. Nothing in either update changes how the items work, so there are no code changes in this release.</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-custom-items/releases/tag/v1.0.2",
+  "latestVersion": "1.0.3",
+  "notes": "<ul><li><strong>Shared library:</strong> logging and the token distance measurement now come from Scorpious187's Module Library, replacing this module's own copies. The items work as before.</li><li><strong>Requires Scorpious187's Module Library 0.4.0.</strong> Foundry offers to update it with this module.</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-custom-items/releases/tag/v1.0.3",
   "critical": false,
   "forceResetId": "",
   "announcement": {

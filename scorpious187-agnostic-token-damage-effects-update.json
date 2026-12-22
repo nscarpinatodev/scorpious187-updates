@@ -1,7 +1,7 @@
 {
-  "latestVersion": "14.3.2",
-  "notes": "<p><strong>What's Changed</strong></p><ul><li>v14.3.2: Outgunned preset, Custom preset change detection by @nscarpinatodev in https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/pull/3</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/releases/tag/v14.3.2",
+  "latestVersion": "14.3.3",
+  "notes": "<p><strong>Requires Scorpious187's Module Library 0.4.0.</strong> Foundry offers to update it with this module.</p><ul><li>Hit point presets, logging and the Token HUD button now come from the shared library. Your chosen preset is kept.</li><li>SW5e is added to the preset list, which is now sorted by name with Custom last.</li><li>Two presets have new names: &quot;D&amp;D 5e&quot; is now &quot;D&amp;D 5th Edition&quot;, and &quot;Fallout TTRPG&quot; is now &quot;Fallout: The Roleplaying Game (2d20)&quot;.</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187-agnostic-token-damage-effects/releases/tag/v14.3.3",
   "critical": false,
   "forceResetId": "",
   "announcement": {

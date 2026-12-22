@@ -1,7 +1,7 @@
 {
-  "latestVersion": "0.3.0",
-  "notes": "<p><strong>New</strong></p><ul><li><strong>Theme Preview</strong> settings menu: every theme rendered as a card in its own colors, grouped by genre. Clicking a card live-previews it across all open Scorpious187 windows; <strong>Save &amp; Apply</strong> sets it as the Family Theme, Cancel (or closing) reverts. Also reachable via <em>api.theming.openPicker()</em>.</li></ul><p><strong>Fixed</strong> (also shipped in 0.2.1)</p><ul><li>The Custom Theme Editor failed to open with <em>Template part &quot;editor&quot; must render a single HTML element</em>.</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-lib/releases/tag/v0.3.0",
+  "latestVersion": "0.4.1",
+  "notes": "<p><strong>Fixed</strong></p><ul><li><strong>Security:</strong> a player can no longer pose as another player or the GM in messages sent through the library's socket router. This protects modules that use the router and check who sent a message; modules that handle their own messages are not changed by it. The library now uses the sender's id that Foundry's server supplies, not one written in the message. Updating is recommended for everyone.</li></ul><p><strong>For module developers</strong></p><ul><li><em>makeSocketRouter</em> handlers receive a <em>senderId</em> that can be trusted. Anything in <em>payload</em> can still be faked, and the router does not check roles, so a handler for something only a GM may send must check <em>game.users.get(senderId)?.isGM</em> itself.</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-lib/releases/tag/v0.4.1",
   "critical": false,
   "forceResetId": "",
   "announcement": {
