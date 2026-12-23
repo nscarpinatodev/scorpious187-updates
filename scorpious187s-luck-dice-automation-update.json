@@ -1,7 +1,7 @@
 {
-  "latestVersion": "2.9.1",
-  "notes": "<p><strong>Fixed</strong></p><ul><li><strong>Distant Spell with Eldritch Spear:</strong> 2024 Eldritch Spear's extra range is no longer added twice when you choose Distant Spell. A level 5 warlock's Eldritch Blast now reaches 540 ft with both, not 840 ft.</li><li><strong>Distant Spell with Spell Sniper:</strong> when Automated Conditions 5e checks range, the Spell Sniper correction is no longer applied twice.</li></ul>",
-  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-luck-dice-automation/releases/tag/v2.9.1",
+  "latestVersion": "2.9.2",
+  "notes": "<p><strong>Fixed</strong></p><ul><li><strong>Lingering Areas:</strong> a 2024 area spell such as Moonbeam no longer affects a creature a second time on the turn it's cast. The save or damage from the cast now counts as that turn's, so ending the turn in the area or stepping back into it doesn't trigger it again until the next turn. 2014 spells, 2024 Web and Stinking Cloud, and 2024 Wall of Thorns work as before.</li></ul>",
+  "notesUrl": "https://github.com/nscarpinatodev/scorpious187s-luck-dice-automation/releases/tag/v2.9.2",
   "critical": false,
   "forceResetId": "",
   "announcement": {
